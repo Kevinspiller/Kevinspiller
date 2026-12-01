@@ -1,6 +1,6 @@
 # Kevin M. Spiller — QA Engineer
 
-QA Engineer with 4+ years focused on quality assurance and 8 years in tech.
+QA Engineer with 8 years focused on quality assurance.
 I build test automation for web, mobile and APIs, integrated into CI/CD pipelines.
 
 **Stack:** Playwright · TypeScript · Cucumber · Appium/WebdriverIO · Postman · k6 · GitHub Actions · DataDog · SQL/MongoDB
