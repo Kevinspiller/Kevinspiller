@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kevin M. Spiller — QA Engineer
 
-<!--
-**Kevinspiller/Kevinspiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer with 4+ years focused on quality assurance and 8 years in tech.
+I build test automation for web, mobile and APIs, integrated into CI/CD pipelines.
 
-Here are some ideas to get you started:
+**Stack:** Playwright · TypeScript · Cucumber · Appium/WebdriverIO · Postman · k6 · GitHub Actions · DataDog · SQL/MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+- **medalert-e2e-playwright** — role-based E2E suite with CI
+- **android-e2e-appium-wdio** — Android automation with Screen Objects
+- **ai-assisted-qa** — Copilot prompts and playbooks for QA workflows
+
+📫 [LinkedIn](https://www.linkedin.com/in/kevinmspiller/) · Open to QA Engineer opportunities (remote)
